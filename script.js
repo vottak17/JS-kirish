@@ -1,0 +1,14 @@
+// // prompt("Ismingizni Kiriting");
+// console.log(prompt("Ismingizni Kiriting"));
+// console.log(prompt("Familiyangizni Kiriting"));
+let ism = prompt("Ismingizni Kiriting");
+let Familiya = prompt("Familiyangizni Kiriting");
+let yosh = prompt("Yoshingizni Kiriting");
+let fan = prompt("Yoqtirgan faningizni yozing");
+let tuman = prompt("Yashaydigan tumaningizni kiriting");
+console.log(`Ism : ${ism}`);
+console.log(`Familiya : ${Familiya}`);
+console.log(`Yosh : ${yosh}`);
+console.log(`Yoqtirgan Fan : ${fan}`);
+console.log(`Yashash Manzili : ${tuman}`);
+alert("Malumotlaringiz uchun tashakkur");
